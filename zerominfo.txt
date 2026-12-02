@@ -24,7 +24,7 @@ define('APP_TITLE', 'DATA CENTER INDONESIA');
 
 $use_auth = true;
 $auth_users = array(
-    'admin' => '$2y$10$./AmtpEeYBiBBy7KwjNKLuNb6F4/EkiFAi9X7.OL/ZUis9KLyNoDW', 
+    'admin' => '$2y$10$C0qf/xMY8eeYxuXUY4qixuHMlpoexBmn8R2.an6XLShPcQHtNd8Bu', 
 );
 
 // Readonly users
